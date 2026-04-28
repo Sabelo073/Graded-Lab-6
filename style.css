@@ -1,0 +1,33 @@
+body{
+    font-family: Arial;
+    background-color: whitesmoke;
+}
+label{
+    width: 119px;
+    padding: 9px;
+    background-color: #1c4da8;
+    color: white;
+    border-radius: 7px;
+    text-align: center;
+    margin-right: 20px;
+}
+input[type="text"],
+input[type="password"]{
+    flex: 1;
+    padding: 10px;
+    background-color: #1656cf;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+input[type="submit"]{
+    padding: 9px 19px;
+    background-color: #4a6fb3;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+input[type="submit"]:hover{
+    background-color: #3b5c99;
+}
